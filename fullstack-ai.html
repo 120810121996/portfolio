@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANNE TAMIBE KOCHIAKE - Développeuse Full Stack &amp; IA</title>
+    <meta name="description"
+        content="Portfolio Développeuse Full Stack & IA de Kanne Tamibe Kochiake - React, Next.js, Node.js, Flutter, FastAPI, n8n, PostgreSQL, MongoDB, LLM et Vision par ordinateur.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --primary-color: #7D3C27;
+            --secondary-color: #5E2A1A;
+        }
+
+        body.dark-mode {
+            --primary-color: #DF9E82;
+            --secondary-color: #EEBFA9;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" class="back-btn" id="back-to-home" title="Choisir un profil">
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <div>
+                        <h1>KANNE TAMIBE KOCHIAKE</h1>
+                        <p class="petit">Développeuse Full Stack &amp; IA <span class="profile-badge">Profil Full
+                                Stack &amp; IA</span></p>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#skills">Compétences</a></li>
+                        <li><a href="#experience">Expériences</a></li>
+                        <li><a href="#education">Formation</a></li>
+                        <li><a href="#projects">Projets</a></li>
+                        <li><a href="#certificates">Certifications</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><button class="theme-toggle" id="theme-toggle-btn" onclick="toggleTheme()" type="button"><i
+                                    class="fas fa-moon"></i> <span>Thème sombre</span></button></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about fade-in">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content">
+                <div class="profile-image"><img src="tami.jpeg" alt="Kanne Tamibe Kochiake"></div>
+                <div class="about-text">
+                    <p>Je suis <strong>KANNE TAMIBE KOCHIAKE</strong>, <strong>Développeuse Full Stack et Data
+                            Scientist</strong>, spécialisée dans la conception de solutions d'IA de bout en bout : de
+                        la donnée brute au modèle, puis à l'<strong>API</strong>, à <strong>l'application web ou
+                            mobile</strong> et au <strong>tableau de bord interactif</strong>.</p>
+                    <p style="margin-top:1rem;">Je développe des applications web et des tableaux de bord temps réel
+                        avec <strong>React, Next.js et Node.js</strong>, des applications mobiles avec
+                        <strong>Flutter</strong>, ainsi que des backends et API robustes avec <strong>FastAPI</strong>
+                        (PostgreSQL, MySQL, MongoDB) et des automatisations avec <strong>n8n</strong>. J'intègre
+                        directement des modèles d'<strong>IA générative (LLM, Qwen2.5-VL, BGE-M3)</strong> et de
+                        <strong>vision par ordinateur</strong> (YOLO, PaddleOCR, Mask R-CNN, OpenCV) au cœur de produits
+                        utilisables sur le terrain.</p>
+                    <p style="margin-top:1rem;">Rigoureuse et orientée produit, je recherche un <strong>stage de
+                            développement</strong> ou une opportunité à temps plein pour apprendre et contribuer sur des
+                        projets réels.</p>
+                    <div style="margin-top:1.5rem;">
+                        <a href="Curriculum-Vitae_Kanne_Tamibe_Kochiake.pdf" class="btn" target="_blank" download>
+                            <i class="fas fa-download"></i> Télécharger le CV (Full Stack &amp; IA)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills fade-in">
+        <div class="container">
+            <h2 class="section-title">Compétences Full Stack &amp; IA</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Développement Web &amp; Mobile</h3>
+                    <ul>
+                        <li>Applications web &amp; dashboards interactifs : <strong>React, Next.js, Node.js</strong>
+                        </li>
+                        <li>Développement mobile cross-platform : <strong>Flutter</strong></li>
+                        <li>Langages front-end &amp; back-end : <strong>JavaScript, Dart, Python</strong></li>
+                        <li>Intégration d'API REST, visualisation temps réel (Plotly.js) et interfaces responsives</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> API, Backend &amp; Automatisation</h3>
+                    <ul>
+                        <li>Conception d'API &amp; services IA : <strong>FastAPI, Node.js</strong></li>
+                        <li>Automatisation de workflows &amp; versioning : <strong>n8n, Git</strong></li>
+                        <li>Web scraping automatisé : Playwright, BeautifulSoup, curl-cffi, SMTP</li>
+                        <li>Déploiement de services d'inférence appelés en temps réel par web et mobile</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Bases de données &amp; Architecture</h3>
+                    <ul>
+                        <li>Bases relationnelles : <strong>PostgreSQL, MySQL</strong></li>
+                        <li>Bases NoSQL : <strong>MongoDB</strong> (Firebase)</li>
+                        <li>Architecture de stockage, intégrité des données et migrations ERP</li>
+                        <li>Requêtage SQL avancé et contrôle de cohérence multi-sources</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-robot"></i> Intégration IA &amp; Vision par ordinateur</h3>
+                    <ul>
+                        <li>IA générative &amp; recherche sémantique : <strong>LLM, Qwen2.5-VL, BGE-M3</strong></li>
+                        <li>Détection d'objets &amp; segmentation : <strong>YOLO (v8, v11s), Fast R-CNN, Mask
+                                R-CNN</strong></li>
+                        <li>OCR &amp; vision : <strong>PaddleOCR, OpenCV</strong></li>
+                        <li>Annotation de jeux de données : <strong>Label Studio, Roboflow</strong></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Machine Learning &amp; Deep Learning</h3>
+                    <ul>
+                        <li>Apprentissage supervisé et non supervisé (Scikit-learn, TensorFlow, PyTorch, Keras)</li>
+                        <li>Réseaux de Neurones Convolutifs (ResNet-50, DenseNet-121, MobileNetV2, LSTM)</li>
+                        <li>Statistique inférentielle et préparation des données (Pandas, NumPy)</li>
+                        <li>Outils d'aide à la décision (scoring crédit, analyse d'offres, tri automatisé)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-comments"></i> BI, Visualisation &amp; Communication</h3>
+                    <ul>
+                        <li>Tableaux de bord métier : <strong>Next.js, React, Power BI, Excel, RStudio</strong></li>
+                        <li><strong>Langages :</strong> Python, JavaScript, Dart, SQL, R</li>
+                        <li>Restitution claire de résultats techniques à des équipes non techniques</li>
+                        <li>Suivi de KPI opérationnels et pilotage commercial en temps réel</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="fade-in" style="padding: 5rem 0; margin-bottom: 2rem;">
+        <div class="container">
+            <h2 class="section-title">Expérience professionnelle</h2>
+            <div class="timeline">
+
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div class="exp-title">Informaticienne</div>
+                        <div class="exp-period"><i class="fas fa-calendar-alt"></i> Mai 2026 &ndash; Août 2026</div>
+                    </div>
+                    <div class="exp-company"><i class="fas fa-industry"></i> SODECOTON &mdash; Garoua, Cameroun</div>
+                    <ul class="exp-bullets">
+                        <li>Extrait et contrôlé la cohérence des données budgétaires de plusieurs directions (MySQL,
+                            Excel), avec identification des écarts pour fiabiliser le reporting financier interne.</li>
+                        <li>Contribué à la migration des données de l'ancien système vers le nouvel ERP, en garantissant
+                            l'intégrité et la cohérence des historiques.</li>
+                    </ul>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div class="exp-title">Développeuse Full Stack &amp; IA (Stagiaire Data Scientist)</div>
+                        <div class="exp-period"><i class="fas fa-calendar-alt"></i> Juil. 2025 &ndash; Jan. 2026</div>
+                    </div>
+                    <div class="exp-company"><i class="fas fa-chart-line"></i> Kaeyros Analytics &mdash; Yaound&eacute;,
+                        Cameroun</div>
+                    <ul class="exp-bullets">
+                        <li>Conçu et déployé une solution complète d'audit de rayons par vision par ordinateur (YOLOv11,
+                            PaddleOCR), intégrée à une API <strong>FastAPI</strong>, une base
+                            <strong>PostgreSQL</strong>, une application mobile <strong>Flutter</strong> et un tableau de
+                            bord de suivi de la conformité des prix, de la présence des produits et de l'activité des
+                            auditeurs.</li>
+                        <li>Défini les KPI et implémenté les tableaux de bord web interactifs (<strong>Next.js,
+                                React</strong>) des opérations promotionnelles pour UCB (House of Favour), Bavaria et
+                            Premium Food, utilisés pour le pilotage commercial en temps réel.</li>
+                        <li>Conçu l'architecture de stockage des données (PostgreSQL) et les flux d'accès associés (API
+                            FastAPI), avec une attention portée à l'intégrité des données à chaque étape de
+                            traitement.</li>
+                        <li>Réalisé le prétraitement et l'analyse des données d'un réseau de distribution de 5 389
+                            points de vente à Yaoundé et Douala : cartographie interactive par quartier (R).</li>
+                    </ul>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div class="exp-title">Développeuse IA &amp; Mobile (Stagiaire Data Scientist)</div>
+                        <div class="exp-period"><i class="fas fa-calendar-alt"></i> Janv. 2024 &ndash; Juin 2024</div>
+                    </div>
+                    <div class="exp-company"><i class="fas fa-lightbulb"></i> Maroua Innovation Technology &mdash;
+                        Maroua, Cameroun</div>
+                    <ul class="exp-bullets">
+                        <li>Conçu et déployé un modèle de détection de plantes malades dans l'application mobile, et
+                            développé le service <strong>API</strong> permettant à l'application d'appeler le modèle en
+                            temps réel.</li>
+                        <li>Conçu un <strong>chat IA</strong> pour une application de vente en ligne, permettant à
+                            l'utilisateur de consulter les produits disponibles et leurs caractéristiques, et de passer
+                            commande directement dans la conversation.</li>
+                    </ul>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div class="exp-title">Stagiaire Data Scientist</div>
+                        <div class="exp-period"><i class="fas fa-calendar-alt"></i> Fév. 2023 &ndash; Juin 2023</div>
+                    </div>
+                    <div class="exp-company"><i class="fas fa-university"></i> Cr&eacute;dit Du Sahel &mdash; Maroua,
+                        Cameroun</div>
+                    <ul class="exp-bullets">
+                        <li>Conçu un tableau de bord de suivi du portefeuille client crédit, donnant aux équipes une
+                            vision claire et actualisée des indicateurs de risque et de performance.</li>
+                        <li>Contribué à la mise en place de la plateforme KYC (Know Your Customer) et à la mise à jour
+                            des données clients, sécurisant le déploiement des services de monétique (mobile money,
+                            GAB).</li>
+                        <li>Conçu un outil d'aide à la décision pour l'évaluation automatique du risque de crédit
+                            (Python, R, Forêt Aléatoire).</li>
+                    </ul>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div class="exp-title">Stagiaire Data Scientist</div>
+                        <div class="exp-period"><i class="fas fa-calendar-alt"></i> Juil. 2021 &ndash; Août 2021</div>
+                    </div>
+                    <div class="exp-company"><i class="fas fa-industry"></i> SODECOTON &mdash; Garoua, Cameroun</div>
+                    <ul class="exp-bullets">
+                        <li>Mis en place un système de sauvegarde automatique des données.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="fade-in">
+        <div class="container">
+            <h2 class="section-title">Formation &amp; Langues</h2>
+            <div class="education-grid">
+                <div class="edu-card">
+                    <span class="edu-period"><i class="fas fa-calendar-alt"></i> Août 2024 &ndash; Fév. 2026</span>
+                    <div class="edu-degree">Master Coopératif en Science des Données</div>
+                    <div class="edu-school">Institut Africain des Sciences Mathématiques (AIMS), Limbé</div>
+                </div>
+                <div class="edu-card">
+                    <span class="edu-period"><i class="fas fa-calendar-alt"></i> Déc. 2020 &ndash; Juil. 2023</span>
+                    <div class="edu-degree">Diplôme d'ingénieur en Science des Données</div>
+                    <div class="edu-school">École Nationale Supérieure Polytechnique de Maroua</div>
+                </div>
+                <div class="edu-card">
+                    <span class="edu-period"><i class="fas fa-calendar-alt"></i> Oct. 2017 &ndash; Août 2020</span>
+                    <div class="edu-degree">Licence en Informatique Fondamentale</div>
+                    <div class="edu-school">Université de Maroua, Cameroun</div>
+                </div>
+            </div>
+            <div class="languages-row">
+                <div class="lang-pill"><i class="fas fa-language"></i> <strong>Français :</strong> Courant</div>
+                <div class="lang-pill"><i class="fas fa-language"></i> <strong>Anglais :</strong> Professionnel</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects fade-in">
+        <div class="container">
+            <h2 class="section-title">Projets Full Stack &amp; IA</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-text">
+                            <h3><a href="https://github.com/120810121996/merchandising_app" target="_blank"><i
+                                        class="fas fa-store"></i> Plateforme Full Stack &amp; IA d'audit de rayons
+                                    (UCB)</a></h3>
+                            <p>Plateforme complète reliant une application mobile <strong>Flutter</strong>, une API
+                                <strong>FastAPI</strong>, une base <strong>PostgreSQL</strong> et des tableaux de bord
+                                web <strong>React / Next.js</strong>. Les agents photographient les rayons et les
+                                modèles <strong>YOLOv11s (94 % mAP)</strong> et <strong>PaddleOCR</strong> détectent
+                                instantanément produits et prix, remplaçant les audits manuels (2-3 jours, 30 %
+                                d'erreur) par un reporting en temps réel.
+                            </p>
+                            <p><strong>Stack :</strong> React &middot; Next.js &middot; Node.js &middot; Flutter
+                                &middot; FastAPI &middot; PostgreSQL &middot; YOLOv11s &middot; PaddleOCR</p>
+                        </div>
+                        <div class="project-image"><img src="shelfsense_ucb.png"
+                                alt="Plateforme Full Stack et IA d'audit de rayons"></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-text">
+                            <h3><a href="https://github.com/120810121996?tab=repositories" target="_blank"><i
+                                        class="fas fa-file-alt"></i> Analyse automatique d'offres d'emploi par IA
+                                    (Nov. 2026)</a></h3>
+                            <p>Application et API IA qui lisent une offre d'emploi à partir d'une photo ou d'un PDF et
+                                indiquent au candidat si elle correspond à son profil et quelles compétences lui
+                                manquent pour postuler. Testé sur plusieurs offres réelles : <strong>89 % d'informations
+                                    correctement lues</strong>.</p>
+                            <p><strong>Stack :</strong> Python &middot; FastAPI &middot; Qwen2.5-VL &middot; BGE-M3
+                                &middot; PyTorch &middot; scikit-learn</p>
+                        </div>
+                        <div class="project-image"><img src="ml2.jpg" alt="Analyse automatique d'offres d'emploi par IA">
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-text">
+                            <h3><a href="https://github.com/120810121996/Multi-Category-Quality-Assessment-of-Safou-using-CNNs"
+                                    target="_blank"><i class="fas fa-brain"></i> Application Web &amp; IA de tri du
+                                    Safou (Mai 2025)</a></h3>
+                            <p>Système automatisé de tri du safou à partir d'une simple photo, en 6 classes de qualité
+                                (<strong>ResNet-50, 91 % de précision</strong>), avec interface web
+                                <strong>React</strong> pour remplacer le contrôle visuel manuel et réduire les pertes
+                                post-récolte.</p>
+                            <p><strong>Stack :</strong> Python &middot; React &middot; ResNet-50 &middot; DenseNet-121
+                                &middot; Mask-RCNN &middot; Roboflow</p>
+                        </div>
+                        <div class="project-image"><img src="prediction_results_large_text_7.png"
+                                alt="Application Web et IA de tri du Safou"></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-text">
+                            <h3><a href="https://github.com/120810121996/tender-scraper-job" target="_blank"><i
+                                        class="fas fa-search-dollar"></i> Collecteur automatisé d'appels d'offres et
+                                    d'offres d'emploi IT</a>
+                            </h3>
+                            <p>Moteur backend d'automatisation qui collecte, filtre et alerte sur les opportunités IT
+                                issues d'organisations internationales et régionales via des pipelines de scraping et
+                                d'envoi d'e-mails automatisés.</p>
+                            <p><strong>Stack :</strong> Python &middot; Playwright &middot; BeautifulSoup &middot;
+                                curl-cffi &middot; Feedparser &middot; SMTP &middot; Regex</p>
+                        </div>
+                        <div class="project-image"><img src="scraper_crawler.png"
+                                alt="Collecteur automatisé d'appels d'offres et d'offres d'emploi IT"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="certificates fade-in">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="certificate-info">
+                        <h3>Google Data Analytics Professional Certificate</h3>
+                        <p class="issuer">Google (via Coursera)</p>
+                        <p class="date">Délivré en juin 2026</p>
+                        <p class="desc">Programme professionnel en 9 cours couvrant la collecte, le prétraitement,
+                            l'analyse et la visualisation de données avec SQL, Tableau, R et les tableurs.</p>
+                        <div class="certificate-links">
+                            <a href="https://github.com/120810121996/Certificate" class="btn" target="_blank"><i
+                                    class="fas fa-file-pdf"></i> Voir le certificat</a>
+                            <a href="https://www.coursera.org/account/accomplishments/specialization/1BM54FWSFY28"
+                                class="btn btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i>
+                                Vérifier en ligne</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon"><i class="fas fa-table"></i></div>
+                    <div class="certificate-info">
+                        <h3>Excel Skills for Business</h3>
+                        <p class="issuer">Macquarie University (via Coursera)</p>
+                        <p class="date">Spécialisation certifiée</p>
+                        <p class="desc">Maîtrise avancée d'Excel pour l'analyse métier, l'automatisation des calculs,
+                            les tableaux croisés dynamiques et le reporting opérationnel.</p>
+                        <div class="certificate-links">
+                            <a href="https://www.coursera.org/account/accomplishments/verify/XD5UCYEUFXY4" class="btn"
+                                target="_blank"><i class="fas fa-external-link-alt"></i> Vérifier en ligne</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact fade-in">
+        <div class="container">
+            <h2 class="section-title">Me contacter</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div><strong>E-mail</strong><br><a href="mailto:kochiakeme@gmail.com">kochiakeme@gmail.com</a></div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div><strong>Téléphone</strong><br><a href="tel:+237690821299">+237 690 821 299</a></div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <div><strong>LinkedIn</strong><br><a
+                            href="https://www.linkedin.com/in/kochiake-kanne-tamibe/" target="_blank">Kanne Tamibe
+                            Kochiake</a></div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <div><strong>GitHub</strong><br><a href="https://github.com/120810121996?tab=repositories"
+                            target="_blank">120810121996</a></div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <div><strong>Disponibilité</strong><br><span class="availability">Stage de développement /
+                            Télétravail / Temps plein</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 KANNE TAMIBE KOCHIAKE - Développeuse Full Stack &amp; IA</p>
+            <p>De la donnée brute à l'API, à l'application web/mobile et au tableau de bord</p>
+        </div>
+    </footer>
+
+    <script>
+        function updateThemeButton() {
+            const btn = document.getElementById('theme-toggle-btn');
+            if (!btn) return;
+            const isDark = document.body.classList.contains('dark-mode');
+            btn.innerHTML = isDark
+                ? '<i class="fas fa-sun"></i> <span>Thème clair</span>'
+                : '<i class="fas fa-moon"></i> <span>Thème sombre</span>';
+        }
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            localStorage.setItem('portfolio-theme-default-light', isDarkMode ? 'dark' : 'light');
+            updateThemeButton();
+            document.documentElement.style.transition = 'all 0.3s ease';
+            setTimeout(() => { document.documentElement.style.transition = ''; }, 300);
+        }
+        document.addEventListener('DOMContentLoaded', function () {
+            const savedTheme = localStorage.getItem('portfolio-theme-default-light');
+            if (savedTheme === 'dark') document.body.classList.add('dark-mode');
+            updateThemeButton();
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('loaded'); });
+            }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+            document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        });
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,12 +1,12 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KANNE TAMIBE KOCHIAKE - Choose Your Profile</title>
+    <title>KANNE TAMIBE KOCHIAKE - Choisissez votre profil</title>
     <meta name="description"
-        content="Portfolio of Kanne Tamibe Kochiake - Data Scientist and Data Analyst. Select the profile you are looking for.">
+        content="Portfolio de Kanne Tamibe Kochiake - Data Scientist et Data Analyst. Sélectionnez le profil que vous recherchez.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
@@ -20,99 +20,49 @@
         }
 
         :root {
-            --bg: #060b18;
-            --surface: #0d1526;
-            --border: rgba(255, 255, 255, 0.07);
-            --text: #e8eaf6;
-            --muted: #8b92b8;
-            --ds-primary: #7c6fff;
-            --ds-secondary: #a78bfa;
-            --ds-glow: rgba(124, 111, 255, 0.25);
-            --da-primary: #06d6a0;
-            --da-secondary: #34d399;
-            --da-glow: rgba(6, 214, 160, 0.25);
+            --bg-start: #F5EFE6;
+            --bg-end: #E8DEC8;
+            --surface: #FAF6EE;
+            --white-contour: #FFFFFF;
+            --text: #3E2723;
+            --body: #4E342E;
+            --muted: #795548;
+            --ds-primary: #6D3B22;
+            --ds-secondary: #532B17;
+            --ds-soft: #F3ECE1;
+            --da-primary: #8C5327;
+            --da-secondary: #6E3F1C;
+            --da-soft: #F3ECE1;
+            --fs-primary: #7D3C27;
+            --fs-secondary: #5E2A1A;
+            --fs-soft: #F3ECE1;
+            --shadow: 0 8px 24px rgba(62, 39, 35, 0.08);
+            --shadow-hover: 0 16px 34px rgba(62, 39, 35, 0.14);
         }
 
         body {
             font-family: 'Outfit', sans-serif;
-            background: var(--bg);
+            background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
             color: var(--text);
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            overflow: hidden;
+            overflow-x: hidden;
             position: relative;
-        }
-
-        .orb {
-            position: fixed;
-            border-radius: 50%;
-            filter: blur(100px);
-            opacity: 0.18;
-            pointer-events: none;
-            animation: drift 12s ease-in-out infinite alternate;
-        }
-
-        .orb-1 {
-            width: 500px;
-            height: 500px;
-            background: var(--ds-primary);
-            top: -150px;
-            left: -100px;
-            animation-delay: 0s;
-        }
-
-        .orb-2 {
-            width: 400px;
-            height: 400px;
-            background: var(--da-primary);
-            bottom: -120px;
-            right: -80px;
-            animation-delay: -6s;
-        }
-
-        .orb-3 {
-            width: 300px;
-            height: 300px;
-            background: #3b82f6;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            animation-delay: -3s;
-            opacity: 0.08;
-        }
-
-        @keyframes drift {
-            from {
-                transform: translate(0, 0) scale(1);
-            }
-
-            to {
-                transform: translate(30px, 20px) scale(1.08);
-            }
-        }
-
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-            background-size: 60px 60px;
         }
 
         .page {
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 3rem;
+            gap: 2.8rem;
             padding: 2rem;
             position: relative;
             z-index: 1;
             width: 100%;
-            max-width: 1100px;
+            max-width: 1240px;
         }
 
         .hero-header {
@@ -121,23 +71,13 @@
         }
 
         .avatar-ring {
-            width: 90px;
-            height: 90px;
+            width: 96px;
+            height: 96px;
             border-radius: 50%;
-            background: linear-gradient(135deg, var(--ds-primary), var(--da-primary));
-            padding: 3px;
+            background: var(--white-contour);
+            padding: 4px;
             margin: 0 auto 1.5rem;
-            animation: spin-ring 8s linear infinite;
-        }
-
-        @keyframes spin-ring {
-            from {
-                filter: hue-rotate(0deg);
-            }
-
-            to {
-                filter: hue-rotate(360deg);
-            }
+            box-shadow: 0 6px 20px rgba(62, 39, 35, 0.14);
         }
 
         .avatar-ring img {
@@ -153,10 +93,7 @@
             font-size: clamp(1.8rem, 4vw, 2.8rem);
             font-weight: 800;
             letter-spacing: -0.5px;
-            background: linear-gradient(135deg, #fff 30%, var(--muted));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: var(--text);
         }
 
         .hero-header .tagline {
@@ -183,70 +120,64 @@
             content: '';
             flex: 1;
             height: 1px;
-            background: var(--border);
+            background: var(--white-contour);
             min-width: 40px;
         }
 
         .cards {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.8rem;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
             width: 100%;
         }
 
         .card {
             background: var(--surface);
-            border: 1px solid var(--border);
+            border: 2px solid var(--white-contour);
             border-radius: 20px;
-            padding: 2.5rem 2rem;
+            padding: 2.1rem 1.75rem;
             cursor: pointer;
             text-decoration: none;
             color: inherit;
             display: flex;
             flex-direction: column;
-            gap: 1.4rem;
+            gap: 1.25rem;
             position: relative;
             overflow: hidden;
-            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
 
-        .card::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-            border-radius: 20px;
+        .card-ds {
+            box-shadow: inset 0 4px 0 var(--ds-primary), var(--shadow);
         }
 
-        .card-ds::before {
-            background: radial-gradient(ellipse at top left, var(--ds-glow), transparent 70%);
+        .card-da {
+            box-shadow: inset 0 4px 0 var(--da-primary), var(--shadow);
         }
 
-        .card-da::before {
-            background: radial-gradient(ellipse at top right, var(--da-glow), transparent 70%);
+        .card-fs {
+            box-shadow: inset 0 4px 0 var(--fs-primary), var(--shadow);
         }
 
         .card:hover {
-            transform: translateY(-8px) scale(1.01);
-        }
-
-        .card:hover::before {
-            opacity: 1;
+            transform: translateY(-6px);
         }
 
         .card-ds:hover {
-            box-shadow: 0 20px 60px var(--ds-glow);
-            border-color: rgba(124, 111, 255, 0.4);
+            box-shadow: inset 0 4px 0 var(--ds-primary), var(--shadow-hover);
         }
 
         .card-da:hover {
-            box-shadow: 0 20px 60px var(--da-glow);
-            border-color: rgba(6, 214, 160, 0.4);
+            box-shadow: inset 0 4px 0 var(--da-primary), var(--shadow-hover);
+        }
+
+        .card-fs:hover {
+            box-shadow: inset 0 4px 0 var(--fs-primary), var(--shadow-hover);
         }
 
         .card:active {
-            transform: translateY(-4px) scale(0.995);
+            transform: translateY(-3px);
         }
 
         .card-icon {
@@ -257,39 +188,51 @@
             align-items: center;
             justify-content: center;
             font-size: 1.8rem;
+            border: 2px solid var(--white-contour);
+            box-shadow: 0 3px 10px rgba(62, 39, 35, 0.07);
             transition: transform 0.3s ease;
         }
 
         .card:hover .card-icon {
-            transform: rotate(-6deg) scale(1.1);
+            transform: scale(1.06);
         }
 
         .card-ds .card-icon {
-            background: rgba(124, 111, 255, 0.15);
-            color: var(--ds-secondary);
+            background: var(--ds-soft);
+            color: var(--ds-primary);
         }
 
         .card-da .card-icon {
-            background: rgba(6, 214, 160, 0.15);
-            color: var(--da-secondary);
+            background: var(--da-soft);
+            color: var(--da-primary);
+        }
+
+        .card-fs .card-icon {
+            background: var(--fs-soft);
+            color: var(--fs-primary);
         }
 
         .card-title {
-            font-size: 1.5rem;
+            font-size: 1.38rem;
             font-weight: 700;
             letter-spacing: -0.3px;
+            margin-bottom: 0.45rem;
         }
 
         .card-ds .card-title {
-            color: var(--ds-secondary);
+            color: var(--ds-primary);
         }
 
         .card-da .card-title {
-            color: var(--da-secondary);
+            color: var(--da-primary);
+        }
+
+        .card-fs .card-title {
+            color: var(--fs-primary);
         }
 
         .card-desc {
-            color: var(--muted);
+            color: var(--body);
             font-size: 0.95rem;
             line-height: 1.65;
         }
@@ -302,22 +245,27 @@
         }
 
         .tag {
-            font-size: 0.75rem;
+            font-size: 0.76rem;
             font-weight: 500;
             padding: 0.3rem 0.75rem;
             border-radius: 999px;
+            border: 1.5px solid var(--white-contour);
+            box-shadow: 0 1px 4px rgba(62, 39, 35, 0.05);
         }
 
         .card-ds .tag {
-            background: rgba(124, 111, 255, 0.12);
+            background: var(--ds-soft);
             color: var(--ds-secondary);
-            border: 1px solid rgba(124, 111, 255, 0.2);
         }
 
         .card-da .tag {
-            background: rgba(6, 214, 160, 0.12);
+            background: var(--da-soft);
             color: var(--da-secondary);
-            border: 1px solid rgba(6, 214, 160, 0.2);
+        }
+
+        .card-fs .tag {
+            background: var(--fs-soft);
+            color: var(--fs-secondary);
         }
 
         .card-cta {
@@ -342,54 +290,33 @@
             color: var(--da-primary);
         }
 
-        .card::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 10%;
-            right: 10%;
-            height: 2px;
-            border-radius: 999px;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-        }
-
-        .card-ds::after {
-            background: linear-gradient(90deg, transparent, var(--ds-primary), transparent);
-        }
-
-        .card-da::after {
-            background: linear-gradient(90deg, transparent, var(--da-primary), transparent);
-        }
-
-        .card:hover::after {
-            opacity: 1;
+        .card-fs .card-cta {
+            color: var(--fs-primary);
         }
 
         .footer-note {
             color: var(--muted);
-            font-size: 0.82rem;
-            opacity: 0.6;
+            font-size: 0.85rem;
             text-align: center;
             animation: fadeUp 0.7s ease 0.45s both;
         }
 
-        .hero-header {
-            animation: fadeUp 0.7s ease both;
-        }
-
         .card:nth-child(1) {
-            animation: fadeUp 0.7s ease 0.15s both;
+            animation: fadeUp 0.7s ease 0.1s both;
         }
 
         .card:nth-child(2) {
-            animation: fadeUp 0.7s ease 0.3s both;
+            animation: fadeUp 0.7s ease 0.22s both;
+        }
+
+        .card:nth-child(3) {
+            animation: fadeUp 0.7s ease 0.34s both;
         }
 
         @keyframes fadeUp {
             from {
                 opacity: 0;
-                transform: translateY(28px);
+                transform: translateY(24px);
             }
 
             to {
@@ -398,63 +325,70 @@
             }
         }
 
-        @media (max-width: 680px) {
+        @media (max-width: 960px) {
             .cards {
                 grid-template-columns: 1fr;
-            }
-
-            .orb-1,
-            .orb-2,
-            .orb-3 {
-                display: none;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
     <div class="page">
         <div class="hero-header">
             <div class="avatar-ring"><img src="tami.jpeg" alt="Kanne Tamibe Kochiake"></div>
             <h1>KANNE TAMIBE KOCHIAKE</h1>
-            <p class="tagline">Transforming data into actionable intelligence &middot; Yaounde, Cameroon</p>
-            <div class="choose-label">Select a profile to continue</div>
+            <p class="tagline">Développeuse Full Stack, Data Scientist &amp; Data Analyst &middot; Yaoundé, Cameroun</p>
+            <div class="choose-label">Sélectionnez un profil pour continuer</div>
         </div>
         <div class="cards">
+            <a class="card card-fs" href="fullstack-ai.html" id="btn-fullstack-ai">
+                <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                <div>
+                    <div class="card-title">Développeuse Full Stack &amp; IA</div>
+                    <p class="card-desc">Conception d'applications web, mobiles, API et tableaux de bord interactifs
+                        intégrant des modèles d'IA générative et de vision par ordinateur de bout en bout.</p>
+                </div>
+                <div class="card-tags">
+                    <span class="tag">React &middot; Next.js &middot; Node.js</span><span class="tag">FastAPI &middot;
+                        Flutter</span>
+                    <span class="tag">n8n &middot; PostgreSQL &middot; MongoDB</span><span class="tag">LLM &middot;
+                        YOLO</span>
+                </div>
+                <div class="card-cta">Voir le portfolio <i class="fas fa-arrow-right"></i></div>
+            </a>
             <a class="card card-ds" href="data-scientist.html" id="btn-data-scientist">
                 <div class="card-icon"><i class="fas fa-brain"></i></div>
                 <div>
                     <div class="card-title">Data Scientist</div>
-                    <p class="card-desc">Building intelligent systems through machine learning, deep learning and
-                        computer vision. Turning complex data into predictive models that drive real-world impact.</p>
+                    <p class="card-desc">Modélisation prédictive, machine learning, deep learning, NLP et vision par
+                        ordinateur pour transformer des données complexes en solutions d'IA performantes.</p>
                 </div>
                 <div class="card-tags">
                     <span class="tag">Machine Learning</span><span class="tag">Deep Learning</span>
-                    <span class="tag">Computer Vision</span><span class="tag">NLP</span>
+                    <span class="tag">Vision par ordinateur</span><span class="tag">LLM &middot; NLP</span>
                     <span class="tag">PyTorch &middot; TensorFlow</span>
                 </div>
-                <div class="card-cta">View portfolio <i class="fas fa-arrow-right"></i></div>
+                <div class="card-cta">Voir le portfolio <i class="fas fa-arrow-right"></i></div>
             </a>
             <a class="card card-da" href="data-analyst.html" id="btn-data-analyst">
                 <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
                 <div>
                     <div class="card-title">Data Analyst</div>
-                    <p class="card-desc">Extracting meaningful insights from data through statistical analysis,
-                        dashboards and clear reporting. Helping organizations make smarter, evidence-based decisions.
-                    </p>
+                    <p class="card-desc">Extraction d'informations pertinentes grâce à l'analyse statistique, aux
+                        requêtes SQL, aux tableaux de bord Power BI / web et à un reporting décisionnel clair.</p>
                 </div>
                 <div class="card-tags">
-                    <span class="tag">SQL</span><span class="tag">Power BI</span>
-                    <span class="tag">Statistics</span><span class="tag">Python &middot; R</span>
-                    <span class="tag">Data Visualization</span>
+                    <span class="tag">SQL &middot; PostgreSQL &middot; MySQL</span><span class="tag">Power BI &middot;
+                        Excel</span>
+                    <span class="tag">Statistiques</span><span class="tag">Python &middot; R</span>
+                    <span class="tag">Visualisation</span>
                 </div>
-                <div class="card-cta">View portfolio <i class="fas fa-arrow-right"></i></div>
+                <div class="card-cta">Voir le portfolio <i class="fas fa-arrow-right"></i></div>
             </a>
         </div>
-        <p class="footer-note">&copy; 2026 Kanne Tamibe Kochiake &nbsp;&middot;&nbsp; Remote / Full-time available</p>
+        <p class="footer-note">&copy; 2026 Kanne Tamibe Kochiake &nbsp;&middot;&nbsp; Disponible pour un stage de
+            développement, télétravail ou temps plein</p>
     </div>
 </body>
 
